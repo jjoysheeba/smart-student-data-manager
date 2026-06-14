@@ -1,5 +1,4 @@
-# smart-student-data-manager
-Java based student management system with file handling and AI insights 
+
 # Smart Student Data Manager
 
 ## Project Overview
